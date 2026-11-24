@@ -1,4 +1,4 @@
-# Paper-trading report — 2026-11-23
+# Paper-trading report — 2026-11-24
 
 Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% included.
 
@@ -22,7 +22,16 @@ Go-live test per strategy: ≥100 closed forward trades, beats the S&P 500 by >0
 **Verdict: NO-GO — keep paper trading**
 
 ## BUY at the next US open (2:30pm UK) — paper
-- none
+- A (strategies A,B,C,G,I,J,K): beat by 7.7%, +4.7% vs S&P on report day
+- ADI (strategies H): beat by 4.6%, -16.9% vs S&P on report day
+- BBY (strategies A,B,C,F,I,J): beat by 8.6%, +3.2% vs S&P on report day
 
 ## SELL on the next trading day, any time before the US close (9pm UK) — paper
-- PNR (strategy A, bought 2026-10-28, now +11.2%)
+- APH (strategy A, bought 2026-10-29, now -10.1%)
+- FLEX (strategy A, bought 2026-10-29, now -27.2%)
+- FTV (strategy A, bought 2026-10-29, now +1.3%)
+- GEHC (strategy A, bought 2026-10-29, now +8.0%)
+- PPG (strategy A, bought 2026-10-29, now +2.3%)
+- VRT (strategy A, bought 2026-10-29, now -27.2%)
+- TGT (strategy B, bought 2026-11-19, now +5.1%)
+- WSM (strategy B, bought 2026-11-19, now -12.4%)
