@@ -20,6 +20,7 @@ Backtest at the time each was added (UK costs of 0.3% round trip; "beat S&P" = a
 | I | A + repeat beater (beat in ≥75% of last 8 reports, and the last one); hold 20 | 2026-11-07 (counts reports from 11-06, entry 11-09) | 2077 / +0.51% / 3.4 / 11 of 12 | 293 / +0.34% / 0.5 |
 | J | A + momentum (beat S&P over the past year); hold 20 | 2026-11-14 (counts reports from 11-13, entry 11-16) | 1831 / +0.64% / 4.0 / 10 of 12 | 176 / +1.07% / 1.1 |
 | K | A + reported after the market close; hold 20 | 2026-11-21 (counts reports from 11-20, entry 11-23) | 1677 / +1.07% / 5.3 / 12 of 12 | 183 / +1.65% / 1.7 |
+| L | A + day-0 move > 2x the stock's usual earnings move; hold 20 | 2026-11-28 (counts reports from 11-27, entry 11-30) | 1055 / +1.01% / 4.4 / 12 of 12 | 134 / +0.32% / 0.4 |
 
 Tested and rejected: predicting the earnings-day direction before the report (walk-forward accuracy 50.3%,
 all pre-report signals |correlation| ≤ 0.03).
@@ -51,4 +52,12 @@ Bar for adding: old-period beat S&P > +0.5% with t ≥ 3 and positive in ≥ 9 o
 | After-close reporters: A + amc == 1 | 1677 / +1.07% / 5.3 / 12 of 12 | 183 / +1.65% / 1.7 | **Added as K** (strongest of the week; overlaps heavily with A) |
 | No leak: A + pre-report volume below normal (volu_pre < 1) | 1615 / +0.77% / 4.1 / 10 of 12 | 188 / −0.61% / −0.8 | Rejected: negative in locked year |
 
-Running total of ideas tried after A–H: 9 (3 added).
+
+### 2026-11-28 (weekly research #4), 2 new ideas tested, 1 carried-over idea added
+| Idea | Old: trades / beat S&P / t / years + | Locked: trades / beat S&P / t | Decision |
+|---|---|---|---|
+| Shrugged-off miss: surprise < 0 but day-0 > +3% vs S&P | 579 / +0.86% / 1.8 / 8 of 12 | 66 / +0.07% / 0.1 | Rejected: t < 3 and only 8 of 12 years |
+| No over-reaction: A with day-0 move under +10% | 2889 / +0.60% / 4.5 / 9 of 12 | 308 / −0.02% / −0.0 | Rejected: negative in locked year |
+| Unusual reaction (tested 2026-11-21, unchanged) | 1055 / +1.01% / 4.4 / 12 of 12 | 134 / +0.32% / 0.4 | **Added as L** (passed last week, held back by the one-per-week rule) |
+
+Running total of ideas tried after A–H: 11 (4 added). Note: I–L are all subsets of A, so they will mostly rise and fall together; future weeks should favour ideas that are not A-variants.

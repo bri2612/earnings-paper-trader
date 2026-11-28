@@ -50,6 +50,8 @@ STRATEGIES = {
           lambda d: A(d) & (d.ret250 > 0), 20, "2026-11-13"),
     "K": ("A plus reported after the market close; hold 20 days",
           lambda d: A(d) & (d.amc == 1), 20, "2026-11-20"),
+    "L": ("A plus unusually big reaction (day move > 2x the stock's usual earnings move); hold 20 days",
+          lambda d: A(d) & (d.day0 > 2 * d.avg_absday0), 20, "2026-11-27"),
 }
 
 
