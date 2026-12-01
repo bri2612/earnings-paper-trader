@@ -1,6 +1,6 @@
 sym,rdate,surp,day0,logged_at_et,forward,strategy,hold,note,entry,exit_or_mark,held,status,ret_pct,spy_pct,excess_pct,pnl_gbp
 APH,2026-10-28,9.46,0.0317186338313362,2026-11-01T22:28:26,False,A,20,,2026-10-29,2026-11-25,20,closed,-10.62,-7.08,-3.54,-21.24
-CBOE,2026-10-30,5.72,0.0854458230156229,2026-11-01T22:28:26,True,A,20,,2026-11-02,2026-11-30,20,closed,6.39,-3.79,10.19,12.79
+CBOE,2026-10-30,5.72,0.0854458230156229,2026-11-01T22:28:26,True,A,20,,2026-11-02,2026-11-30,20,closed,6.66,-3.79,10.45,13.31
 CVX,2026-10-30,8.47,0.0352698576338763,2026-11-01T22:28:26,True,A,20,,2026-11-02,2026-11-30,20,closed,-8.36,-3.79,-4.57,-16.73
 D,2026-10-30,6.0,0.0407634379645813,2026-11-01T22:28:26,True,A,20,,2026-11-02,2026-11-30,20,closed,1.83,-3.79,5.62,3.66
 DASH,2026-10-29,31.43,0.0599291962770867,2026-11-01T22:28:26,False,A,20,,2026-10-30,2026-11-27,20,closed,-7.11,-4.64,-2.46,-14.21
@@ -43,21 +43,21 @@ MDLZ,2026-10-30,10.18,0.0562706002997146,2026-11-01 18:06,True,B,5,,2026-11-02,2
 REGN,2026-10-30,23.54,0.1510021121112053,2026-11-01 18:06,True,B,5,,2026-11-02,2026-11-06,5,closed,-2.77,-3.48,0.71,-5.53
 VLTO,2026-10-30,8.26,0.0853823282426342,2026-11-01 18:06,True,B,5,,2026-11-02,2026-11-06,5,closed,3.54,-3.48,7.02,7.08
 WY,2026-10-30,128.31,0.0481088070520767,2026-11-01 18:06,True,B,5,,2026-11-02,2026-11-06,5,closed,1.69,-3.48,5.17,3.39
-CBOE,2026-10-30,5.72,0.0854458230156229,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,6.39,-3.79,10.19,12.79
-CVX,2026-10-30,8.47,0.0352698576338763,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,-8.36,-3.79,-4.57,-16.73
-D,2026-10-30,6.0,0.0407634379645813,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,1.83,-3.79,5.62,3.66
-DXCM,2026-10-30,8.31,0.0472548835307735,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,-0.82,-3.79,2.97,-1.64
-GDDY,2026-10-30,9.63,0.1249157302920465,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,-13.41,-3.79,-9.61,-26.81
-GILD,2026-10-30,16.23,0.0483430862295555,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,2.77,-3.79,6.56,5.53
-LNT,2026-10-30,16.22,0.0391845567866651,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,0.88,-3.79,4.68,1.77
-MDLZ,2026-10-30,10.18,0.0562706002997146,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,2.37,-3.79,6.16,4.74
-REGN,2026-10-30,23.54,0.1510021121112053,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,4.38,-3.79,8.17,8.75
-VLTO,2026-10-30,8.26,0.0853823282426342,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,5.31,-3.79,9.11,10.63
-WY,2026-10-30,128.31,0.0481088070520767,2026-11-01 18:06,True,C,60,,2026-11-02,2026-11-30,20,open,0.87,-3.79,4.66,1.73
+CBOE,2026-10-30,5.72,0.0854458230156229,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,8.23,-2.99,11.21,16.45
+CVX,2026-10-30,8.47,0.0352698576338763,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,-7.66,-2.99,-4.68,-15.32
+D,2026-10-30,6.0,0.0407634379645813,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,2.62,-2.99,5.61,5.25
+DXCM,2026-10-30,8.31,0.0472548835307735,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,1.97,-2.99,4.95,3.93
+GDDY,2026-10-30,9.63,0.1249157302920465,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,-14.91,-2.99,-11.93,-29.83
+GILD,2026-10-30,16.23,0.0483430862295555,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,2.36,-2.99,5.34,4.71
+LNT,2026-10-30,16.22,0.0391845567866651,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,1.05,-2.99,4.04,2.1
+MDLZ,2026-10-30,10.18,0.0562706002997146,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,1.68,-2.99,4.66,3.36
+REGN,2026-10-30,23.54,0.1510021121112053,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,5.27,-2.99,8.25,10.53
+VLTO,2026-10-30,8.26,0.0853823282426342,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,3.71,-2.99,6.69,7.42
+WY,2026-10-30,128.31,0.0481088070520767,2026-11-01 18:06,True,C,60,,2026-11-02,2026-12-01,21,open,0.38,-2.99,3.37,0.76
 MDLZ,2026-10-30,10.18,0.0562706002997146,2026-11-01 18:06,True,D,20,,2026-11-02,2026-11-30,20,closed,2.37,-3.79,6.16,4.74
 REGN,2026-10-30,23.54,0.1510021121112053,2026-11-01 18:06,True,D,20,,2026-11-02,2026-11-30,20,closed,4.38,-3.79,8.17,8.75
 REGN,2026-10-30,23.54,0.1510021121112053,2026-11-01 18:06,True,E,20,,2026-11-02,2026-11-30,20,closed,4.38,-3.79,8.17,8.75
-CBOE,2026-10-30,5.72,0.0854458230156229,2026-11-01 18:06,True,F,20,,2026-11-02,2026-11-30,20,closed,6.39,-3.79,10.19,12.79
+CBOE,2026-10-30,5.72,0.0854458230156229,2026-11-01 18:06,True,F,20,,2026-11-02,2026-11-30,20,closed,6.66,-3.79,10.45,13.31
 CVX,2026-10-30,8.47,0.0352698576338763,2026-11-01 18:06,True,F,20,,2026-11-02,2026-11-30,20,closed,-8.36,-3.79,-4.57,-16.73
 D,2026-10-30,6.0,0.0407634379645813,2026-11-01 18:06,True,F,20,,2026-11-02,2026-11-30,20,closed,1.83,-3.79,5.62,3.66
 DXCM,2026-10-30,8.31,0.0472548835307735,2026-11-01 18:06,True,F,20,,2026-11-02,2026-11-30,20,closed,-0.82,-3.79,2.97,-1.64
@@ -77,44 +77,44 @@ ILMN,2026-10-30,6.08,-0.1686806416485596,2026-11-01 18:06,True,H,20,,2026-11-02,
 INTC,2026-10-30,30.29,-0.268031767676556,2026-11-01 18:06,True,H,20,,2026-11-02,2026-11-30,20,closed,-9.78,-3.79,-5.99,-19.56
 RDDT,2026-10-30,5.6,-0.2744777566530213,2026-11-01 18:06,True,H,20,,2026-11-02,2026-11-30,20,closed,3.38,-3.79,7.17,6.75
 RMD,2026-10-30,8.86,-0.072806098218938,2026-11-01 18:06,True,H,20,,2026-11-02,2026-11-30,20,closed,3.42,-3.79,7.21,6.83
-SNDK,2026-10-30,6.69,-0.1169726827947328,2026-11-01 18:06,True,H,20,,2026-11-02,2026-11-30,15,open,-38.24,-3.79,-34.45,-76.48
+SNDK,2026-10-30,6.69,-0.1169726827947328,2026-11-01 18:06,True,H,20,,2026-11-02,2026-12-01,15,open,-35.45,-2.99,-32.46,-70.9
 TWLO,2026-10-30,12.37,-0.1346892974508118,2026-11-01 18:06,True,H,20,,2026-11-02,2026-11-30,20,closed,-8.26,-3.79,-4.46,-16.52
-ABNB,2026-11-06,10.99,0.1136101449087838,2026-11-06 18:27,True,A,20,,2026-11-09,2026-11-30,15,open,-7.88,-1.52,-6.36,-15.76
-AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.09,-0.56,2.65,4.19
-AKAM,2026-11-06,5.85,0.0643219289752154,2026-11-06 18:27,True,A,20,,2026-11-09,2026-11-30,15,open,19.22,-1.52,20.74,38.44
-ALL,2026-11-05,40.24,0.035394822327543,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.33,-0.56,2.89,4.66
-ANET,2026-11-04,11.22,0.0339208583258754,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,8.53,-4.55,13.08,17.06
-APP,2026-11-05,6.65,0.3544873603517248,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,14.58,-0.56,15.13,29.15
-BEN,2026-11-06,21.92,0.0440662117570271,2026-11-06 18:27,True,A,20,,2026-11-09,2026-11-30,15,open,-0.62,-1.52,0.9,-1.23
-CAH,2026-11-05,10.91,0.0665787342561784,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,5.43,-0.56,5.99,10.87
-CDW,2026-11-04,9.4,0.1102100556076675,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-0.31,-4.55,4.24,-0.61
-CI,2026-11-05,6.3,0.0312238298466218,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,-7.86,-0.56,-7.3,-15.72
-CLX,2026-11-03,45.18,0.0403899277242436,2026-11-03 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,17.16,-4.24,21.41,34.33
-COP,2026-11-05,7.31,0.033284132120535,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.85,-0.56,3.41,5.71
-DD,2026-11-03,11.46,0.0830664330620143,2026-11-03 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-0.73,-4.24,3.52,-1.45
-DUK,2026-11-05,6.86,0.0478729521640938,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,3.46,-0.56,4.02,6.92
-ECHO,2026-11-03,3178.08,0.0347768683317564,2026-11-03 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-7.13,-4.24,-2.89,-14.26
-EVRG,2026-11-05,11.18,0.0580113058595889,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,1.36,-0.56,1.92,2.72
-EW,2026-11-05,8.62,0.0586836517543437,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,5.7,-0.56,6.26,11.4
-GWW,2026-11-04,7.53,0.0488696655842308,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-3.46,-4.55,1.09,-6.92
-HUM,2026-11-06,30.33,0.0501797055414594,2026-11-06 18:27,True,A,20,,2026-11-09,2026-11-30,15,open,-6.11,-1.52,-4.6,-12.22
-IDXX,2026-11-02,7.98,0.2232730794609946,2026-11-02 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-11-30,19,open,6.79,-2.93,9.72,13.59
-JKHY,2026-11-04,6.08,0.0917343229112142,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-1.73,-4.55,2.82,-3.46
-MAR,2026-11-02,5.97,0.0473646343225605,2026-11-02 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-11-30,19,open,0.72,-2.93,3.66,1.45
-MCD,2026-11-04,5.62,0.0487956690621318,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-1.22,-4.55,3.33,-2.44
-MCK,2026-11-05,8.62,0.0464855848173245,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.07,-0.56,2.63,4.15
-MRNA,2026-11-06,130.29,0.0495968110453928,2026-11-06 18:27,True,A,20,,2026-11-09,2026-11-30,15,open,-5.75,-1.52,-4.23,-11.5
-MSI,2026-11-05,5.75,0.0843742944596034,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,6.18,-0.56,6.74,12.37
-PODD,2026-11-04,25.35,0.0490901076924075,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-17.95,-4.55,-13.4,-35.91
-PRU,2026-11-04,13.64,0.0493018129450744,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-4.36,-4.55,0.2,-8.71
-RVTY,2026-11-03,5.68,0.075372420945442,2026-11-03 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-8.55,-4.24,-4.31,-17.09
-SO,2026-11-05,13.44,0.0464542277788401,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,3.36,-0.56,3.92,6.73
-SOLV,2026-11-06,7.87,0.0335815139401547,2026-11-06 18:27,True,A,20,,2026-11-09,2026-11-30,15,open,-5.73,-1.52,-4.21,-11.46
-STE,2026-11-05,9.83,0.0691411319706477,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,3.99,-0.56,4.54,7.97
-SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-7.03,-4.55,-2.48,-14.07
-TPR,2026-11-05,16.42,0.1147964124252144,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,-1.14,-0.56,-0.58,-2.27
-VTRS,2026-11-05,11.28,0.0310844691712758,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,8.08,-0.56,8.64,16.16
-XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-13.04,-4.55,-8.49,-26.08
+ABNB,2026-11-06,10.99,0.1136101449087838,2026-11-06 18:27,True,A,20,,2026-11-09,2026-12-01,16,open,-4.54,-0.69,-3.85,-9.09
+AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,0.74,0.28,0.46,1.48
+AKAM,2026-11-06,5.85,0.0643219289752154,2026-11-06 18:27,True,A,20,,2026-11-09,2026-12-01,16,open,22.27,-0.69,22.96,44.54
+ALL,2026-11-05,40.24,0.035394822327543,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,1.1,0.28,0.83,2.2
+ANET,2026-11-04,11.22,0.0339208583258754,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,16.65,-3.75,20.4,33.29
+APP,2026-11-05,6.65,0.3544873603517248,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,19.89,0.28,19.62,39.78
+BEN,2026-11-06,21.92,0.0440662117570271,2026-11-06 18:27,True,A,20,,2026-11-09,2026-12-01,16,open,0.33,-0.69,1.02,0.66
+CAH,2026-11-05,10.91,0.0665787342561784,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-0.42,0.28,-0.69,-0.83
+CDW,2026-11-04,9.4,0.1102100556076675,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,1.33,-3.75,5.08,2.65
+CI,2026-11-05,6.3,0.0312238298466218,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-9.16,0.28,-9.43,-18.31
+CLX,2026-11-03,45.18,0.0403899277242436,2026-11-03 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,14.28,-3.44,17.72,28.56
+COP,2026-11-05,7.31,0.033284132120535,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.99,0.28,3.71,7.97
+DD,2026-11-03,11.46,0.0830664330620143,2026-11-03 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,1.51,-3.44,4.95,3.02
+DUK,2026-11-05,6.86,0.0478729521640938,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.11,0.28,2.84,6.22
+ECHO,2026-11-03,3178.08,0.0347768683317564,2026-11-03 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-5.45,-3.44,-2.01,-10.9
+EVRG,2026-11-05,11.18,0.0580113058595889,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,1.77,0.28,1.49,3.54
+EW,2026-11-05,8.62,0.0586836517543437,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,4.86,0.28,4.59,9.72
+GWW,2026-11-04,7.53,0.0488696655842308,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-2.97,-3.75,0.78,-5.94
+HUM,2026-11-06,30.33,0.0501797055414594,2026-11-06 18:27,True,A,20,,2026-11-09,2026-12-01,16,open,-6.67,-0.69,-5.98,-13.34
+IDXX,2026-11-02,7.98,0.2232730794609946,2026-11-02 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-12-01,20,closed,6.88,-2.12,9.0,13.77
+JKHY,2026-11-04,6.08,0.0917343229112142,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-2.77,-3.75,0.98,-5.53
+MAR,2026-11-02,5.97,0.0473646343225605,2026-11-02 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-12-01,20,closed,2.33,-2.12,4.45,4.66
+MCD,2026-11-04,5.62,0.0487956690621318,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-3.57,-3.75,0.18,-7.13
+MCK,2026-11-05,8.62,0.0464855848173245,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-0.96,0.28,-1.24,-1.93
+MRNA,2026-11-06,130.29,0.0495968110453928,2026-11-06 18:27,True,A,20,,2026-11-09,2026-12-01,16,open,-7.79,-0.69,-7.1,-15.59
+MSI,2026-11-05,5.75,0.0843742944596034,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,6.07,0.28,5.79,12.14
+PODD,2026-11-04,25.35,0.0490901076924075,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-18.32,-3.75,-14.57,-36.65
+PRU,2026-11-04,13.64,0.0493018129450744,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-4.78,-3.75,-1.03,-9.56
+RVTY,2026-11-03,5.68,0.075372420945442,2026-11-03 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-9.66,-3.44,-6.22,-19.31
+SO,2026-11-05,13.44,0.0464542277788401,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.01,0.28,2.74,6.02
+SOLV,2026-11-06,7.87,0.0335815139401547,2026-11-06 18:27,True,A,20,,2026-11-09,2026-12-01,16,open,-7.12,-0.69,-6.43,-14.25
+STE,2026-11-05,9.83,0.0691411319706477,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,2.85,0.28,2.57,5.7
+SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-5.84,-3.75,-2.09,-11.68
+TPR,2026-11-05,16.42,0.1147964124252144,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,0.85,0.28,0.57,1.7
+VTRS,2026-11-05,11.28,0.0310844691712758,2026-11-05 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.74,0.28,3.47,7.48
+XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,A,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-10.24,-3.75,-6.49,-20.49
 ABNB,2026-11-06,10.99,0.1136101449087838,2026-11-06 18:27,True,B,5,,2026-11-09,2026-11-13,5,closed,-3.38,1.37,-4.76,-6.76
 AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,B,5,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-12,5,closed,1.79,2.73,-0.94,3.58
 AKAM,2026-11-06,5.85,0.0643219289752154,2026-11-06 18:27,True,B,5,,2026-11-09,2026-11-13,5,closed,8.17,1.37,6.8,16.34
@@ -151,200 +151,200 @@ SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,B,5,reconstructed:
 TPR,2026-11-05,16.42,0.1147964124252144,2026-11-05 17:43,True,B,5,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-12,5,closed,0.67,2.73,-2.06,1.35
 VTRS,2026-11-05,11.28,0.0310844691712758,2026-11-05 17:43,True,B,5,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-12,5,closed,9.71,2.73,6.97,19.41
 XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,B,5,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-11,5,closed,-3.21,-1.04,-2.17,-6.42
-ABNB,2026-11-06,10.99,0.1136101449087838,2026-11-06 18:27,True,C,60,,2026-11-09,2026-11-30,15,open,-7.88,-1.52,-6.36,-15.76
-AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.09,-0.56,2.65,4.19
-AKAM,2026-11-06,5.85,0.0643219289752154,2026-11-06 18:27,True,C,60,,2026-11-09,2026-11-30,15,open,19.22,-1.52,20.74,38.44
-ALL,2026-11-05,40.24,0.035394822327543,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.33,-0.56,2.89,4.66
-ANET,2026-11-04,11.22,0.0339208583258754,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,8.53,-4.55,13.08,17.06
-APP,2026-11-05,6.65,0.3544873603517248,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,14.58,-0.56,15.13,29.15
-BEN,2026-11-06,21.92,0.0440662117570271,2026-11-06 18:27,True,C,60,,2026-11-09,2026-11-30,15,open,-0.62,-1.52,0.9,-1.23
-CAH,2026-11-05,10.91,0.0665787342561784,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,5.43,-0.56,5.99,10.87
-CDW,2026-11-04,9.4,0.1102100556076675,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-0.31,-4.55,4.24,-0.61
-CI,2026-11-05,6.3,0.0312238298466218,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,-7.86,-0.56,-7.3,-15.72
-CLX,2026-11-03,45.18,0.0403899277242436,2026-11-03 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,17.16,-4.24,21.41,34.33
-COP,2026-11-05,7.31,0.033284132120535,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.85,-0.56,3.41,5.71
-DD,2026-11-03,11.46,0.0830664330620143,2026-11-03 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-0.73,-4.24,3.52,-1.45
-DUK,2026-11-05,6.86,0.0478729521640938,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,3.46,-0.56,4.02,6.92
-ECHO,2026-11-03,3178.08,0.0347768683317564,2026-11-03 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-7.13,-4.24,-2.89,-14.26
-EVRG,2026-11-05,11.18,0.0580113058595889,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,1.36,-0.56,1.92,2.72
-EW,2026-11-05,8.62,0.0586836517543437,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,5.7,-0.56,6.26,11.4
-GWW,2026-11-04,7.53,0.0488696655842308,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-3.46,-4.55,1.09,-6.92
-HUM,2026-11-06,30.33,0.0501797055414594,2026-11-06 18:27,True,C,60,,2026-11-09,2026-11-30,15,open,-6.11,-1.52,-4.6,-12.22
-IDXX,2026-11-02,7.98,0.2232730794609946,2026-11-02 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-11-30,19,open,6.79,-2.93,9.72,13.59
-JKHY,2026-11-04,6.08,0.0917343229112142,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-1.73,-4.55,2.82,-3.46
-MAR,2026-11-02,5.97,0.0473646343225605,2026-11-02 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-11-30,19,open,0.72,-2.93,3.66,1.45
-MCD,2026-11-04,5.62,0.0487956690621318,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-1.22,-4.55,3.33,-2.44
-MCK,2026-11-05,8.62,0.0464855848173245,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.07,-0.56,2.63,4.15
-MRNA,2026-11-06,130.29,0.0495968110453928,2026-11-06 18:27,True,C,60,,2026-11-09,2026-11-30,15,open,-5.75,-1.52,-4.23,-11.5
-MSI,2026-11-05,5.75,0.0843742944596034,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,6.18,-0.56,6.74,12.37
-PODD,2026-11-04,25.35,0.0490901076924075,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-17.95,-4.55,-13.4,-35.91
-PRU,2026-11-04,13.64,0.0493018129450744,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-4.36,-4.55,0.2,-8.71
-RVTY,2026-11-03,5.68,0.075372420945442,2026-11-03 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-8.55,-4.24,-4.31,-17.09
-SO,2026-11-05,13.44,0.0464542277788401,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,3.36,-0.56,3.92,6.73
-SOLV,2026-11-06,7.87,0.0335815139401547,2026-11-06 18:27,True,C,60,,2026-11-09,2026-11-30,15,open,-5.73,-1.52,-4.21,-11.46
-STE,2026-11-05,9.83,0.0691411319706477,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,3.99,-0.56,4.54,7.97
-SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-7.03,-4.55,-2.48,-14.07
-TPR,2026-11-05,16.42,0.1147964124252144,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,-1.14,-0.56,-0.58,-2.27
-VTRS,2026-11-05,11.28,0.0310844691712758,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,8.08,-0.56,8.64,16.16
-XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-13.04,-4.55,-8.49,-26.08
-ABNB,2026-11-06,10.99,0.1136101449087838,2026-11-06 18:27,True,D,20,,2026-11-09,2026-11-30,15,open,-7.88,-1.52,-6.36,-15.76
-AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.09,-0.56,2.65,4.19
-CAH,2026-11-05,10.91,0.0665787342561784,2026-11-05 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,5.43,-0.56,5.99,10.87
-DD,2026-11-03,11.46,0.0830664330620143,2026-11-03 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-0.73,-4.24,3.52,-1.45
-EVRG,2026-11-05,11.18,0.0580113058595889,2026-11-05 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,1.36,-0.56,1.92,2.72
-HUM,2026-11-06,30.33,0.0501797055414594,2026-11-06 18:27,True,D,20,,2026-11-09,2026-11-30,15,open,-6.11,-1.52,-4.6,-12.22
-SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-7.03,-4.55,-2.48,-14.07
-TPR,2026-11-05,16.42,0.1147964124252144,2026-11-05 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,-1.14,-0.56,-0.58,-2.27
-XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-13.04,-4.55,-8.49,-26.08
-ANET,2026-11-04,11.22,0.0339208583258754,2026-11-04 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,8.53,-4.55,13.08,17.06
-APP,2026-11-05,6.65,0.3544873603517248,2026-11-05 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,14.58,-0.56,15.13,29.15
-EVRG,2026-11-05,11.18,0.0580113058595889,2026-11-05 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,1.36,-0.56,1.92,2.72
-IDXX,2026-11-02,7.98,0.2232730794609946,2026-11-02 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-11-30,19,open,6.79,-2.93,9.72,13.59
-MSI,2026-11-05,5.75,0.0843742944596034,2026-11-05 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,6.18,-0.56,6.74,12.37
-SOLV,2026-11-06,7.87,0.0335815139401547,2026-11-06 18:27,True,E,20,,2026-11-09,2026-11-30,15,open,-5.73,-1.52,-4.21,-11.46
-SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-7.03,-4.55,-2.48,-14.07
-XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-13.04,-4.55,-8.49,-26.08
-AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.09,-0.56,2.65,4.19
-APP,2026-11-05,6.65,0.3544873603517248,2026-11-05 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,14.58,-0.56,15.13,29.15
-BEN,2026-11-06,21.92,0.0440662117570271,2026-11-06 18:27,True,F,20,,2026-11-09,2026-11-30,15,open,-0.62,-1.52,0.9,-1.23
-CDW,2026-11-04,9.4,0.1102100556076675,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-0.31,-4.55,4.24,-0.61
-CLX,2026-11-03,45.18,0.0403899277242436,2026-11-03 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,17.16,-4.24,21.41,34.33
-DD,2026-11-03,11.46,0.0830664330620143,2026-11-03 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-0.73,-4.24,3.52,-1.45
-ECHO,2026-11-03,3178.08,0.0347768683317564,2026-11-03 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-7.13,-4.24,-2.89,-14.26
-EW,2026-11-05,8.62,0.0586836517543437,2026-11-05 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,5.7,-0.56,6.26,11.4
-GWW,2026-11-04,7.53,0.0488696655842308,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-3.46,-4.55,1.09,-6.92
-HUM,2026-11-06,30.33,0.0501797055414594,2026-11-06 18:27,True,F,20,,2026-11-09,2026-11-30,15,open,-6.11,-1.52,-4.6,-12.22
-IDXX,2026-11-02,7.98,0.2232730794609946,2026-11-02 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-11-30,19,open,6.79,-2.93,9.72,13.59
-JKHY,2026-11-04,6.08,0.0917343229112142,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-1.73,-4.55,2.82,-3.46
-MCD,2026-11-04,5.62,0.0487956690621318,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-1.22,-4.55,3.33,-2.44
-MRNA,2026-11-06,130.29,0.0495968110453928,2026-11-06 18:27,True,F,20,,2026-11-09,2026-11-30,15,open,-5.75,-1.52,-4.23,-11.5
-MSI,2026-11-05,5.75,0.0843742944596034,2026-11-05 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,6.18,-0.56,6.74,12.37
-PODD,2026-11-04,25.35,0.0490901076924075,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-17.95,-4.55,-13.4,-35.91
-PRU,2026-11-04,13.64,0.0493018129450744,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-4.36,-4.55,0.2,-8.71
-RVTY,2026-11-03,5.68,0.075372420945442,2026-11-03 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-8.55,-4.24,-4.31,-17.09
-SOLV,2026-11-06,7.87,0.0335815139401547,2026-11-06 18:27,True,F,20,,2026-11-09,2026-11-30,15,open,-5.73,-1.52,-4.21,-11.46
-STE,2026-11-05,9.83,0.0691411319706477,2026-11-05 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,3.99,-0.56,4.54,7.97
-SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-7.03,-4.55,-2.48,-14.07
-XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-13.04,-4.55,-8.49,-26.08
-AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.09,-0.56,2.65,4.19
-ALL,2026-11-05,40.24,0.035394822327543,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.33,-0.56,2.89,4.66
-CAH,2026-11-05,10.91,0.0665787342561784,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,5.43,-0.56,5.99,10.87
-CI,2026-11-05,6.3,0.0312238298466218,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,-7.86,-0.56,-7.3,-15.72
-DUK,2026-11-05,6.86,0.0478729521640938,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,3.46,-0.56,4.02,6.92
-EVRG,2026-11-05,11.18,0.0580113058595889,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,1.36,-0.56,1.92,2.72
-EW,2026-11-05,8.62,0.0586836517543437,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,5.7,-0.56,6.26,11.4
-GWW,2026-11-04,7.53,0.0488696655842308,2026-11-04 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-3.46,-4.55,1.09,-6.92
-HUM,2026-11-06,30.33,0.0501797055414594,2026-11-06 18:27,True,G,20,,2026-11-09,2026-11-30,15,open,-6.11,-1.52,-4.6,-12.22
-MAR,2026-11-02,5.97,0.0473646343225605,2026-11-02 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-11-30,19,open,0.72,-2.93,3.66,1.45
-MCK,2026-11-05,8.62,0.0464855848173245,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.07,-0.56,2.63,4.15
-MSI,2026-11-05,5.75,0.0843742944596034,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,6.18,-0.56,6.74,12.37
-PRU,2026-11-04,13.64,0.0493018129450744,2026-11-04 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-4.36,-4.55,0.2,-8.71
-SO,2026-11-05,13.44,0.0464542277788401,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,3.36,-0.56,3.92,6.73
-SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-7.03,-4.55,-2.48,-14.07
-VTRS,2026-11-05,11.28,0.0310844691712758,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,8.08,-0.56,8.64,16.16
-ADM,2026-11-03,10.42,-0.0712244122276736,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-5.95,-4.24,-1.71,-11.91
-APA,2026-11-04,21.87,-0.0851798754815424,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,2.92,-4.55,7.47,5.84
-APTV,2026-11-03,7.39,-0.0683318772154421,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-9.98,-4.24,-5.74,-19.95
-BALL,2026-11-03,2.9,-0.0743887240676761,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,4.65,-4.24,8.9,9.31
-COHR,2026-11-05,5.99,-0.085745769000278,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,27.71,-0.56,28.27,55.42
-CRL,2026-11-04,3.55,-0.0892148271412284,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,4.7,-4.55,9.25,9.4
-CVS,2026-11-04,26.6,-0.1417774247727463,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,0.8,-4.55,5.35,1.6
-DDOG,2026-11-04,26.38,-0.1607221796491601,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-6.93,-4.55,-2.38,-13.87
-EXPE,2026-11-05,5.66,-0.0933021719073847,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,-8.75,-0.56,-8.19,-17.5
-FIS,2026-11-04,0.6,-0.2532449542911417,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-7.99,-4.55,-3.44,-15.98
-HSIC,2026-11-03,0.91,-0.0505557267140269,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,1.79,-4.24,6.03,3.58
-IFF,2026-11-04,1.8,-0.0654435986446649,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-4.2,-4.55,0.35,-8.41
-IRM,2026-11-05,4.64,-0.0668133807528609,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,-1.15,-0.56,-0.59,-2.3
-IT,2026-11-03,26.4,-0.1349307292680763,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-10.79,-4.24,-6.55,-21.57
-KDP,2026-11-03,6.39,-0.0594826076252337,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-5.05,-4.24,-0.81,-10.09
-LDOS,2026-11-03,19.37,-0.0684744357157086,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-1.31,-4.24,2.93,-2.61
-LITE,2026-11-02,8.19,-0.1811263533001068,2026-11-02 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-11-30,19,open,-19.43,-2.93,-16.5,-38.86
-MCHP,2026-11-06,3.4,-0.1033554227286785,2026-11-06 18:27,True,H,20,,2026-11-09,2026-11-30,15,open,6.26,-1.52,7.77,12.51
-NWS,2026-11-05,7.74,-0.0882832135532674,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,-2.16,-0.56,-1.61,-4.33
-NWSA,2026-11-05,7.74,-0.089416099524703,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,-2.09,-0.56,-1.53,-4.17
-QCOM,2026-11-05,0.48,-0.0508329082726866,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,5.56,-0.56,6.12,11.12
-ROK,2026-11-05,5.05,-0.0974555482555131,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-11-30,16,open,2.23,-0.56,2.78,4.45
-SMCI,2026-11-04,46.61,-0.0735420609294715,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-11-30,17,open,-16.33,-4.55,-11.78,-32.66
-ZBRA,2026-11-03,0.89,-0.0905778236875276,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-11-30,18,open,-1.23,-4.24,3.01,-2.46
-AKAM,2026-11-06,5.85,0.0643219289752154,2026-11-07 05:18,True,I,20,,2026-11-09,2026-11-30,15,open,19.22,-1.52,20.74,38.44
-HUM,2026-11-06,30.33,0.0501797055414594,2026-11-07 05:18,True,I,20,,2026-11-09,2026-11-30,15,open,-6.11,-1.52,-4.6,-12.22
-MRNA,2026-11-06,130.29,0.0495968110453928,2026-11-07 05:18,True,I,20,,2026-11-09,2026-11-30,15,open,-5.75,-1.52,-4.23,-11.5
-SOLV,2026-11-06,7.87,0.0335815139401547,2026-11-07 05:18,True,I,20,,2026-11-09,2026-11-30,15,open,-5.73,-1.52,-4.21,-11.46
-CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,A,20,,2026-11-10,2026-11-30,14,open,-12.2,-2.31,-9.89,-24.4
-LITE,2026-11-06,8.189999,0.0535563102539387,2026-11-10 17:46,False,A,20,,2026-11-09,2026-11-30,15,open,0.21,-1.52,1.73,0.43
-NRG,2026-11-09,54.53,0.0795185328102254,2026-11-10 17:46,False,A,20,,2026-11-10,2026-11-30,14,open,0.98,-2.31,3.28,1.95
-TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,A,20,,2026-11-11,2026-11-30,13,open,4.15,-3.46,7.6,8.3
-VST,2026-11-06,32.959998,0.1023768457556224,2026-11-10 17:46,False,A,20,,2026-11-09,2026-11-30,15,open,-1.18,-1.52,0.33,-2.37
+ABNB,2026-11-06,10.99,0.1136101449087838,2026-11-06 18:27,True,C,60,,2026-11-09,2026-12-01,16,open,-4.54,-0.69,-3.85,-9.09
+AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,0.74,0.28,0.46,1.48
+AKAM,2026-11-06,5.85,0.0643219289752154,2026-11-06 18:27,True,C,60,,2026-11-09,2026-12-01,16,open,22.27,-0.69,22.96,44.54
+ALL,2026-11-05,40.24,0.035394822327543,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,1.1,0.28,0.83,2.2
+ANET,2026-11-04,11.22,0.0339208583258754,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,16.65,-3.75,20.4,33.29
+APP,2026-11-05,6.65,0.3544873603517248,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,19.89,0.28,19.62,39.78
+BEN,2026-11-06,21.92,0.0440662117570271,2026-11-06 18:27,True,C,60,,2026-11-09,2026-12-01,16,open,0.33,-0.69,1.02,0.66
+CAH,2026-11-05,10.91,0.0665787342561784,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-0.42,0.28,-0.69,-0.83
+CDW,2026-11-04,9.4,0.1102100556076675,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,1.33,-3.75,5.08,2.65
+CI,2026-11-05,6.3,0.0312238298466218,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-9.16,0.28,-9.43,-18.31
+CLX,2026-11-03,45.18,0.0403899277242436,2026-11-03 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,14.28,-3.44,17.72,28.56
+COP,2026-11-05,7.31,0.033284132120535,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.99,0.28,3.71,7.97
+DD,2026-11-03,11.46,0.0830664330620143,2026-11-03 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,1.51,-3.44,4.95,3.02
+DUK,2026-11-05,6.86,0.0478729521640938,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.11,0.28,2.84,6.22
+ECHO,2026-11-03,3178.08,0.0347768683317564,2026-11-03 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-5.45,-3.44,-2.01,-10.9
+EVRG,2026-11-05,11.18,0.0580113058595889,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,1.77,0.28,1.49,3.54
+EW,2026-11-05,8.62,0.0586836517543437,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,4.86,0.28,4.59,9.72
+GWW,2026-11-04,7.53,0.0488696655842308,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-2.97,-3.75,0.78,-5.94
+HUM,2026-11-06,30.33,0.0501797055414594,2026-11-06 18:27,True,C,60,,2026-11-09,2026-12-01,16,open,-6.67,-0.69,-5.98,-13.34
+IDXX,2026-11-02,7.98,0.2232730794609946,2026-11-02 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-12-01,20,open,6.88,-2.12,9.0,13.77
+JKHY,2026-11-04,6.08,0.0917343229112142,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-2.77,-3.75,0.98,-5.53
+MAR,2026-11-02,5.97,0.0473646343225605,2026-11-02 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-12-01,20,open,2.33,-2.12,4.45,4.66
+MCD,2026-11-04,5.62,0.0487956690621318,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-3.57,-3.75,0.18,-7.13
+MCK,2026-11-05,8.62,0.0464855848173245,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-0.96,0.28,-1.24,-1.93
+MRNA,2026-11-06,130.29,0.0495968110453928,2026-11-06 18:27,True,C,60,,2026-11-09,2026-12-01,16,open,-7.79,-0.69,-7.1,-15.59
+MSI,2026-11-05,5.75,0.0843742944596034,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,6.07,0.28,5.79,12.14
+PODD,2026-11-04,25.35,0.0490901076924075,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-18.32,-3.75,-14.57,-36.65
+PRU,2026-11-04,13.64,0.0493018129450744,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-4.78,-3.75,-1.03,-9.56
+RVTY,2026-11-03,5.68,0.075372420945442,2026-11-03 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-9.66,-3.44,-6.22,-19.31
+SO,2026-11-05,13.44,0.0464542277788401,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.01,0.28,2.74,6.02
+SOLV,2026-11-06,7.87,0.0335815139401547,2026-11-06 18:27,True,C,60,,2026-11-09,2026-12-01,16,open,-7.12,-0.69,-6.43,-14.25
+STE,2026-11-05,9.83,0.0691411319706477,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,2.85,0.28,2.57,5.7
+SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-5.84,-3.75,-2.09,-11.68
+TPR,2026-11-05,16.42,0.1147964124252144,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,0.85,0.28,0.57,1.7
+VTRS,2026-11-05,11.28,0.0310844691712758,2026-11-05 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.74,0.28,3.47,7.48
+XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,C,60,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-10.24,-3.75,-6.49,-20.49
+ABNB,2026-11-06,10.99,0.1136101449087838,2026-11-06 18:27,True,D,20,,2026-11-09,2026-12-01,16,open,-4.54,-0.69,-3.85,-9.09
+AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,0.74,0.28,0.46,1.48
+CAH,2026-11-05,10.91,0.0665787342561784,2026-11-05 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-0.42,0.28,-0.69,-0.83
+DD,2026-11-03,11.46,0.0830664330620143,2026-11-03 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,1.51,-3.44,4.95,3.02
+EVRG,2026-11-05,11.18,0.0580113058595889,2026-11-05 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,1.77,0.28,1.49,3.54
+HUM,2026-11-06,30.33,0.0501797055414594,2026-11-06 18:27,True,D,20,,2026-11-09,2026-12-01,16,open,-6.67,-0.69,-5.98,-13.34
+SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-5.84,-3.75,-2.09,-11.68
+TPR,2026-11-05,16.42,0.1147964124252144,2026-11-05 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,0.85,0.28,0.57,1.7
+XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,D,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-10.24,-3.75,-6.49,-20.49
+ANET,2026-11-04,11.22,0.0339208583258754,2026-11-04 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,16.65,-3.75,20.4,33.29
+APP,2026-11-05,6.65,0.3544873603517248,2026-11-05 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,19.89,0.28,19.62,39.78
+EVRG,2026-11-05,11.18,0.0580113058595889,2026-11-05 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,1.77,0.28,1.49,3.54
+IDXX,2026-11-02,7.98,0.2232730794609946,2026-11-02 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-12-01,20,closed,6.88,-2.12,9.0,13.77
+MSI,2026-11-05,5.75,0.0843742944596034,2026-11-05 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,6.07,0.28,5.79,12.14
+SOLV,2026-11-06,7.87,0.0335815139401547,2026-11-06 18:27,True,E,20,,2026-11-09,2026-12-01,16,open,-7.12,-0.69,-6.43,-14.25
+SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-5.84,-3.75,-2.09,-11.68
+XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,E,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-10.24,-3.75,-6.49,-20.49
+AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,0.74,0.28,0.46,1.48
+APP,2026-11-05,6.65,0.3544873603517248,2026-11-05 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,19.89,0.28,19.62,39.78
+BEN,2026-11-06,21.92,0.0440662117570271,2026-11-06 18:27,True,F,20,,2026-11-09,2026-12-01,16,open,0.33,-0.69,1.02,0.66
+CDW,2026-11-04,9.4,0.1102100556076675,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,1.33,-3.75,5.08,2.65
+CLX,2026-11-03,45.18,0.0403899277242436,2026-11-03 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,14.28,-3.44,17.72,28.56
+DD,2026-11-03,11.46,0.0830664330620143,2026-11-03 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,1.51,-3.44,4.95,3.02
+ECHO,2026-11-03,3178.08,0.0347768683317564,2026-11-03 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-5.45,-3.44,-2.01,-10.9
+EW,2026-11-05,8.62,0.0586836517543437,2026-11-05 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,4.86,0.28,4.59,9.72
+GWW,2026-11-04,7.53,0.0488696655842308,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-2.97,-3.75,0.78,-5.94
+HUM,2026-11-06,30.33,0.0501797055414594,2026-11-06 18:27,True,F,20,,2026-11-09,2026-12-01,16,open,-6.67,-0.69,-5.98,-13.34
+IDXX,2026-11-02,7.98,0.2232730794609946,2026-11-02 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-12-01,20,closed,6.88,-2.12,9.0,13.77
+JKHY,2026-11-04,6.08,0.0917343229112142,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-2.77,-3.75,0.98,-5.53
+MCD,2026-11-04,5.62,0.0487956690621318,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-3.57,-3.75,0.18,-7.13
+MRNA,2026-11-06,130.29,0.0495968110453928,2026-11-06 18:27,True,F,20,,2026-11-09,2026-12-01,16,open,-7.79,-0.69,-7.1,-15.59
+MSI,2026-11-05,5.75,0.0843742944596034,2026-11-05 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,6.07,0.28,5.79,12.14
+PODD,2026-11-04,25.35,0.0490901076924075,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-18.32,-3.75,-14.57,-36.65
+PRU,2026-11-04,13.64,0.0493018129450744,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-4.78,-3.75,-1.03,-9.56
+RVTY,2026-11-03,5.68,0.075372420945442,2026-11-03 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-9.66,-3.44,-6.22,-19.31
+SOLV,2026-11-06,7.87,0.0335815139401547,2026-11-06 18:27,True,F,20,,2026-11-09,2026-12-01,16,open,-7.12,-0.69,-6.43,-14.25
+STE,2026-11-05,9.83,0.0691411319706477,2026-11-05 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,2.85,0.28,2.57,5.7
+SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-5.84,-3.75,-2.09,-11.68
+XYZ,2026-11-04,10.19,0.1365087183379583,2026-11-04 17:43,True,F,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-10.24,-3.75,-6.49,-20.49
+AFL,2026-11-05,35.24,0.0515937073392952,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,0.74,0.28,0.46,1.48
+ALL,2026-11-05,40.24,0.035394822327543,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,1.1,0.28,0.83,2.2
+CAH,2026-11-05,10.91,0.0665787342561784,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-0.42,0.28,-0.69,-0.83
+CI,2026-11-05,6.3,0.0312238298466218,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-9.16,0.28,-9.43,-18.31
+DUK,2026-11-05,6.86,0.0478729521640938,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.11,0.28,2.84,6.22
+EVRG,2026-11-05,11.18,0.0580113058595889,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,1.77,0.28,1.49,3.54
+EW,2026-11-05,8.62,0.0586836517543437,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,4.86,0.28,4.59,9.72
+GWW,2026-11-04,7.53,0.0488696655842308,2026-11-04 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-2.97,-3.75,0.78,-5.94
+HUM,2026-11-06,30.33,0.0501797055414594,2026-11-06 18:27,True,G,20,,2026-11-09,2026-12-01,16,open,-6.67,-0.69,-5.98,-13.34
+MAR,2026-11-02,5.97,0.0473646343225605,2026-11-02 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-12-01,20,closed,2.33,-2.12,4.45,4.66
+MCK,2026-11-05,8.62,0.0464855848173245,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-0.96,0.28,-1.24,-1.93
+MSI,2026-11-05,5.75,0.0843742944596034,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,6.07,0.28,5.79,12.14
+PRU,2026-11-04,13.64,0.0493018129450744,2026-11-04 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-4.78,-3.75,-1.03,-9.56
+SO,2026-11-05,13.44,0.0464542277788401,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.01,0.28,2.74,6.02
+SWK,2026-11-04,48.29,0.1145281156571824,2026-11-04 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-5.84,-3.75,-2.09,-11.68
+VTRS,2026-11-05,11.28,0.0310844691712758,2026-11-05 17:43,True,G,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,3.74,0.28,3.47,7.48
+ADM,2026-11-03,10.42,-0.0712244122276736,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-4.74,-3.44,-1.3,-9.48
+APA,2026-11-04,21.87,-0.0851798754815424,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,4.75,-3.75,8.51,9.51
+APTV,2026-11-03,7.39,-0.0683318772154421,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-8.54,-3.44,-5.1,-17.08
+BALL,2026-11-03,2.9,-0.0743887240676761,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,4.51,-3.44,7.95,9.02
+COHR,2026-11-05,5.99,-0.085745769000278,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,39.96,0.28,39.68,79.92
+CRL,2026-11-04,3.55,-0.0892148271412284,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,4.14,-3.75,7.89,8.28
+CVS,2026-11-04,26.6,-0.1417774247727463,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-1.1,-3.75,2.66,-2.19
+DDOG,2026-11-04,26.38,-0.1607221796491601,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,0.72,-3.75,4.47,1.44
+EXPE,2026-11-05,5.66,-0.0933021719073847,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-8.77,0.28,-9.04,-17.53
+FIS,2026-11-04,0.6,-0.2532449542911417,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-10.97,-3.75,-7.22,-21.94
+HSIC,2026-11-03,0.91,-0.0505557267140269,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-0.2,-3.44,3.23,-0.41
+IFF,2026-11-04,1.8,-0.0654435986446649,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-5.31,-3.75,-1.55,-10.61
+IRM,2026-11-05,4.64,-0.0668133807528609,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,0.37,0.28,0.09,0.74
+IT,2026-11-03,26.4,-0.1349307292680763,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-13.1,-3.44,-9.66,-26.19
+KDP,2026-11-03,6.39,-0.0594826076252337,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-4.24,-3.44,-0.8,-8.47
+LDOS,2026-11-03,19.37,-0.0684744357157086,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-2.08,-3.44,1.36,-4.16
+LITE,2026-11-02,8.19,-0.1811263533001068,2026-11-02 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-03,2026-12-01,20,closed,-15.08,-2.12,-12.96,-30.16
+MCHP,2026-11-06,3.4,-0.1033554227286785,2026-11-06 18:27,True,H,20,,2026-11-09,2026-12-01,16,open,10.52,-0.69,11.21,21.05
+NWS,2026-11-05,7.74,-0.0882832135532674,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-1.82,0.28,-2.09,-3.64
+NWSA,2026-11-05,7.74,-0.089416099524703,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,-2.43,0.28,-2.7,-4.86
+QCOM,2026-11-05,0.48,-0.0508329082726866,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,5.52,0.28,5.25,11.04
+ROK,2026-11-05,5.05,-0.0974555482555131,2026-11-05 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-06,2026-12-01,17,open,5.35,0.28,5.07,10.7
+SMCI,2026-11-04,46.61,-0.0735420609294715,2026-11-04 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-05,2026-12-01,18,open,-9.82,-3.75,-6.06,-19.63
+ZBRA,2026-11-03,0.89,-0.0905778236875276,2026-11-03 17:43,True,H,20,reconstructed: signal made by the frozen rule on the evening run that failed to save,2026-11-04,2026-12-01,19,open,-0.84,-3.44,2.6,-1.68
+AKAM,2026-11-06,5.85,0.0643219289752154,2026-11-07 05:18,True,I,20,,2026-11-09,2026-12-01,16,open,22.27,-0.69,22.96,44.54
+HUM,2026-11-06,30.33,0.0501797055414594,2026-11-07 05:18,True,I,20,,2026-11-09,2026-12-01,16,open,-6.67,-0.69,-5.98,-13.34
+MRNA,2026-11-06,130.29,0.0495968110453928,2026-11-07 05:18,True,I,20,,2026-11-09,2026-12-01,16,open,-7.79,-0.69,-7.1,-15.59
+SOLV,2026-11-06,7.87,0.0335815139401547,2026-11-07 05:18,True,I,20,,2026-11-09,2026-12-01,16,open,-7.12,-0.69,-6.43,-14.25
+CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,A,20,,2026-11-10,2026-12-01,15,open,-7.15,-1.49,-5.66,-14.31
+LITE,2026-11-06,8.189999,0.0535563102539387,2026-11-10 17:46,False,A,20,,2026-11-09,2026-12-01,16,open,5.62,-0.69,6.31,11.24
+NRG,2026-11-09,54.53,0.0795185328102254,2026-11-10 17:46,False,A,20,,2026-11-10,2026-12-01,15,open,6.7,-1.49,8.19,13.4
+TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,A,20,,2026-11-11,2026-12-01,14,open,5.54,-2.65,8.19,11.08
+VST,2026-11-06,32.959998,0.1023768457556224,2026-11-10 17:46,False,A,20,,2026-11-09,2026-12-01,16,open,2.05,-0.69,2.74,4.1
 CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,B,5,,2026-11-10,2026-11-16,5,closed,1.81,-1.37,3.18,3.62
 LITE,2026-11-06,8.189999,0.0535563102539387,2026-11-10 17:46,False,B,5,,2026-11-09,2026-11-13,5,closed,8.59,1.37,7.21,17.17
 NRG,2026-11-09,54.53,0.0795185328102254,2026-11-10 17:46,False,B,5,,2026-11-10,2026-11-16,5,closed,-1.25,-1.37,0.12,-2.5
 TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,B,5,,2026-11-11,2026-11-17,5,closed,-10.66,-3.52,-7.14,-21.31
 VST,2026-11-06,32.959998,0.1023768457556224,2026-11-10 17:46,False,B,5,,2026-11-09,2026-11-13,5,closed,3.61,1.37,2.24,7.23
-CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,C,60,,2026-11-10,2026-11-30,14,open,-12.2,-2.31,-9.89,-24.4
-LITE,2026-11-06,8.189999,0.0535563102539387,2026-11-10 17:46,False,C,60,,2026-11-09,2026-11-30,15,open,0.21,-1.52,1.73,0.43
-NRG,2026-11-09,54.53,0.0795185328102254,2026-11-10 17:46,False,C,60,,2026-11-10,2026-11-30,14,open,0.98,-2.31,3.28,1.95
-TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,C,60,,2026-11-11,2026-11-30,13,open,4.15,-3.46,7.6,8.3
-VST,2026-11-06,32.959998,0.1023768457556224,2026-11-10 17:46,False,C,60,,2026-11-09,2026-11-30,15,open,-1.18,-1.52,0.33,-2.37
-CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,D,20,,2026-11-10,2026-11-30,14,open,-12.2,-2.31,-9.89,-24.4
-NRG,2026-11-09,54.53,0.0795185328102254,2026-11-10 17:46,False,D,20,,2026-11-10,2026-11-30,14,open,0.98,-2.31,3.28,1.95
-TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,D,20,,2026-11-11,2026-11-30,13,open,4.15,-3.46,7.6,8.3
-VST,2026-11-06,32.959998,0.1023768457556224,2026-11-10 17:46,False,D,20,,2026-11-09,2026-11-30,15,open,-1.18,-1.52,0.33,-2.37
-TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,E,20,,2026-11-11,2026-11-30,13,open,4.15,-3.46,7.6,8.3
-CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,F,20,,2026-11-10,2026-11-30,14,open,-12.2,-2.31,-9.89,-24.4
-NRG,2026-11-09,54.53,0.0795185328102254,2026-11-10 17:46,False,F,20,,2026-11-10,2026-11-30,14,open,0.98,-2.31,3.28,1.95
-TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,F,20,,2026-11-11,2026-11-30,13,open,4.15,-3.46,7.6,8.3
-VST,2026-11-06,32.959998,0.1023768457556224,2026-11-10 17:46,False,F,20,,2026-11-09,2026-11-30,15,open,-1.18,-1.52,0.33,-2.37
-SKYD,2026-11-10,129.42000000000002,-0.0721818932335089,2026-11-10 17:46,True,H,20,,2026-11-11,2026-11-30,13,open,-18.96,-3.46,-15.5,-37.91
-CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,I,20,,2026-11-10,2026-11-30,14,open,-12.2,-2.31,-9.89,-24.4
-LITE,2026-11-06,8.189999,0.0535563102539387,2026-11-10 17:46,False,I,20,,2026-11-09,2026-11-30,15,open,0.21,-1.52,1.73,0.43
-TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,I,20,,2026-11-11,2026-11-30,13,open,4.15,-3.46,7.6,8.3
-CSCO,2026-11-13,5.6399997,-0.0588126988181794,2026-11-13 17:45,True,H,20,,2026-11-16,2026-11-30,10,open,3.55,-2.53,6.09,7.1
-TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,A,20,,2026-11-19,2026-11-30,7,open,2.11,-0.92,3.02,4.22
-WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,A,20,,2026-11-19,2026-11-30,7,open,-15.31,-0.92,-14.39,-30.62
+CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,C,60,,2026-11-10,2026-12-01,15,open,-7.15,-1.49,-5.66,-14.31
+LITE,2026-11-06,8.189999,0.0535563102539387,2026-11-10 17:46,False,C,60,,2026-11-09,2026-12-01,16,open,5.62,-0.69,6.31,11.24
+NRG,2026-11-09,54.53,0.0795185328102254,2026-11-10 17:46,False,C,60,,2026-11-10,2026-12-01,15,open,6.7,-1.49,8.19,13.4
+TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,C,60,,2026-11-11,2026-12-01,14,open,5.54,-2.65,8.19,11.08
+VST,2026-11-06,32.959998,0.1023768457556224,2026-11-10 17:46,False,C,60,,2026-11-09,2026-12-01,16,open,2.05,-0.69,2.74,4.1
+CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,D,20,,2026-11-10,2026-12-01,15,open,-7.15,-1.49,-5.66,-14.31
+NRG,2026-11-09,54.53,0.0795185328102254,2026-11-10 17:46,False,D,20,,2026-11-10,2026-12-01,15,open,6.7,-1.49,8.19,13.4
+TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,D,20,,2026-11-11,2026-12-01,14,open,5.54,-2.65,8.19,11.08
+VST,2026-11-06,32.959998,0.1023768457556224,2026-11-10 17:46,False,D,20,,2026-11-09,2026-12-01,16,open,2.05,-0.69,2.74,4.1
+TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,E,20,,2026-11-11,2026-12-01,14,open,5.54,-2.65,8.19,11.08
+CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,F,20,,2026-11-10,2026-12-01,15,open,-7.15,-1.49,-5.66,-14.31
+NRG,2026-11-09,54.53,0.0795185328102254,2026-11-10 17:46,False,F,20,,2026-11-10,2026-12-01,15,open,6.7,-1.49,8.19,13.4
+TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,F,20,,2026-11-11,2026-12-01,14,open,5.54,-2.65,8.19,11.08
+VST,2026-11-06,32.959998,0.1023768457556224,2026-11-10 17:46,False,F,20,,2026-11-09,2026-12-01,16,open,2.05,-0.69,2.74,4.1
+SKYD,2026-11-10,129.42000000000002,-0.0721818932335089,2026-11-10 17:46,True,H,20,,2026-11-11,2026-12-01,14,open,-18.58,-2.65,-15.94,-37.17
+CEG,2026-11-09,30.08,0.080916748588611,2026-11-10 17:46,False,I,20,,2026-11-10,2026-12-01,15,open,-7.15,-1.49,-5.66,-14.31
+LITE,2026-11-06,8.189999,0.0535563102539387,2026-11-10 17:46,False,I,20,,2026-11-09,2026-12-01,16,open,5.62,-0.69,6.31,11.24
+TTWO,2026-11-10,66.38,0.0868045860883284,2026-11-10 17:46,True,I,20,,2026-11-11,2026-12-01,14,open,5.54,-2.65,8.19,11.08
+CSCO,2026-11-13,5.6399997,-0.0588126988181794,2026-11-13 17:45,True,H,20,,2026-11-16,2026-12-01,11,open,7.31,-1.72,9.02,14.62
+TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,A,20,,2026-11-19,2026-12-01,8,open,2.28,-0.08,2.37,4.56
+WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,A,20,,2026-11-19,2026-12-01,8,open,-18.17,-0.08,-18.09,-36.35
 TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,B,5,,2026-11-19,2026-11-25,5,closed,2.84,-3.12,5.96,5.69
 WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,B,5,,2026-11-19,2026-11-25,5,closed,-12.96,-3.12,-9.85,-25.93
-TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,C,60,,2026-11-19,2026-11-30,7,open,2.11,-0.92,3.02,4.22
-WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,C,60,,2026-11-19,2026-11-30,7,open,-15.31,-0.92,-14.39,-30.62
-TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,E,20,,2026-11-19,2026-11-30,7,open,2.11,-0.92,3.02,4.22
-TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,F,20,,2026-11-19,2026-11-30,7,open,2.11,-0.92,3.02,4.22
-WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,F,20,,2026-11-19,2026-11-30,7,open,-15.31,-0.92,-14.39,-30.62
-TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,I,20,,2026-11-19,2026-11-30,7,open,2.11,-0.92,3.02,4.22
-WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,I,20,,2026-11-19,2026-11-30,7,open,-15.31,-0.92,-14.39,-30.62
-TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,J,20,,2026-11-19,2026-11-30,7,open,2.11,-0.92,3.02,4.22
-WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,J,20,,2026-11-19,2026-11-30,7,open,-15.31,-0.92,-14.39,-30.62
-P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,A,20,,2026-11-20,2026-11-30,6,open,2.53,2.41,0.12,5.06
+TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,C,60,,2026-11-19,2026-12-01,8,open,2.28,-0.08,2.37,4.56
+WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,C,60,,2026-11-19,2026-12-01,8,open,-18.17,-0.08,-18.09,-36.35
+TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,E,20,,2026-11-19,2026-12-01,8,open,2.28,-0.08,2.37,4.56
+TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,F,20,,2026-11-19,2026-12-01,8,open,2.28,-0.08,2.37,4.56
+WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,F,20,,2026-11-19,2026-12-01,8,open,-18.17,-0.08,-18.09,-36.35
+TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,I,20,,2026-11-19,2026-12-01,8,open,2.28,-0.08,2.37,4.56
+WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,I,20,,2026-11-19,2026-12-01,8,open,-18.17,-0.08,-18.09,-36.35
+TGT,2026-11-18,27.23,0.043176065862207,2026-11-18 17:45,True,J,20,,2026-11-19,2026-12-01,8,open,2.28,-0.08,2.37,4.56
+WSM,2026-11-18,37.87,0.0432101999073987,2026-11-18 17:45,True,J,20,,2026-11-19,2026-12-01,8,open,-18.17,-0.08,-18.09,-36.35
+P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,A,20,,2026-11-20,2026-12-01,7,open,7.7,3.27,4.43,15.4
 P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,B,5,,2026-11-20,2026-11-27,5,closed,-2.01,1.77,-3.78,-4.03
-P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,C,60,,2026-11-20,2026-11-30,6,open,2.53,2.41,0.12,5.06
-P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,D,20,,2026-11-20,2026-11-30,6,open,2.53,2.41,0.12,5.06
-P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,I,20,,2026-11-20,2026-11-30,6,open,2.53,2.41,0.12,5.06
-P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,J,20,,2026-11-20,2026-11-30,6,open,2.53,2.41,0.12,5.06
-INTU,2026-11-20,12.34,-0.091265889432579,2026-11-20 17:45,True,H,20,,2026-11-23,2026-11-30,5,open,-1.57,0.89,-2.46,-3.14
-PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,A,20,,2026-11-20,2026-11-30,6,open,12.21,2.41,9.8,24.42
+P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,C,60,,2026-11-20,2026-12-01,7,open,7.7,3.27,4.43,15.4
+P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,D,20,,2026-11-20,2026-12-01,7,open,7.7,3.27,4.43,15.4
+P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,I,20,,2026-11-20,2026-12-01,7,open,7.7,3.27,4.43,15.4
+P,2026-11-19,10.8500004,0.0668751530522631,2026-11-19 17:45,True,J,20,,2026-11-20,2026-12-01,7,open,7.7,3.27,4.43,15.4
+INTU,2026-11-20,12.34,-0.091265889432579,2026-11-20 17:45,True,H,20,,2026-11-23,2026-12-01,6,open,-0.41,1.73,-2.14,-0.82
+PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,A,20,,2026-11-20,2026-12-01,7,open,10.43,3.27,7.16,20.86
 PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,B,5,,2026-11-20,2026-11-27,5,closed,1.85,1.77,0.08,3.7
-PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,C,60,,2026-11-20,2026-11-30,6,open,12.21,2.41,9.8,24.42
-PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,E,20,,2026-11-20,2026-11-30,6,open,12.21,2.41,9.8,24.42
-PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,F,20,,2026-11-20,2026-11-30,6,open,12.21,2.41,9.8,24.42
-WSM,2026-11-19,7.59,-0.1319765593153252,2026-11-23 17:46,False,H,20,,2026-11-20,2026-11-30,6,open,-5.35,2.41,-7.77,-10.71
-PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,I,20,,2026-11-20,2026-11-30,6,open,12.21,2.41,9.8,24.42
-PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,J,20,,2026-11-20,2026-11-30,6,open,12.21,2.41,9.8,24.42
-A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,A,20,,2026-11-25,2026-11-30,3,open,0.67,3.93,-3.25,1.35
-BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,A,20,,2026-11-25,2026-11-30,3,open,2.86,3.93,-1.06,5.73
-A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,B,5,,2026-11-25,2026-11-30,3,open,0.67,3.93,-3.25,1.35
-BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,B,5,,2026-11-25,2026-11-30,3,open,2.86,3.93,-1.06,5.73
-A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,C,60,,2026-11-25,2026-11-30,3,open,0.67,3.93,-3.25,1.35
-BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,C,60,,2026-11-25,2026-11-30,3,open,2.86,3.93,-1.06,5.73
-BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,F,20,,2026-11-25,2026-11-30,3,open,2.86,3.93,-1.06,5.73
-A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,G,20,,2026-11-25,2026-11-30,3,open,0.67,3.93,-3.25,1.35
-ADI,2026-11-24,4.56,-0.1688698675911085,2026-11-24 17:45,True,H,20,,2026-11-25,2026-11-30,3,open,14.96,3.93,11.03,29.92
-A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,I,20,,2026-11-25,2026-11-30,3,open,0.67,3.93,-3.25,1.35
-BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,I,20,,2026-11-25,2026-11-30,3,open,2.86,3.93,-1.06,5.73
-A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,J,20,,2026-11-25,2026-11-30,3,open,0.67,3.93,-3.25,1.35
-BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,J,20,,2026-11-25,2026-11-30,3,open,2.86,3.93,-1.06,5.73
-A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,K,20,,2026-11-25,2026-11-30,3,open,0.67,3.93,-3.25,1.35
-HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,A,20,,2026-11-27,2026-11-30,2,open,-1.56,0.67,-2.23,-3.11
-HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,B,5,,2026-11-27,2026-11-30,2,open,-1.56,0.67,-2.23,-3.11
-HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,C,60,,2026-11-27,2026-11-30,2,open,-1.56,0.67,-2.23,-3.11
-HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,D,20,,2026-11-27,2026-11-30,2,open,-1.56,0.67,-2.23,-3.11
-HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,F,20,,2026-11-27,2026-11-30,2,open,-1.56,0.67,-2.23,-3.11
-HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,J,20,,2026-11-27,2026-11-30,2,open,-1.56,0.67,-2.23,-3.11
-HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,K,20,,2026-11-27,2026-11-30,2,open,-1.56,0.67,-2.23,-3.11
+PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,C,60,,2026-11-20,2026-12-01,7,open,10.43,3.27,7.16,20.86
+PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,E,20,,2026-11-20,2026-12-01,7,open,10.43,3.27,7.16,20.86
+PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,F,20,,2026-11-20,2026-12-01,7,open,10.43,3.27,7.16,20.86
+WSM,2026-11-19,7.59,-0.1319765593153252,2026-11-23 17:46,False,H,20,,2026-11-20,2026-12-01,7,open,-8.55,3.27,-11.83,-17.11
+PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,I,20,,2026-11-20,2026-12-01,7,open,10.43,3.27,7.16,20.86
+PANW,2026-11-19,8.21,0.0837869295003854,2026-11-23 17:46,False,J,20,,2026-11-20,2026-12-01,7,open,10.43,3.27,7.16,20.86
+A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,A,20,,2026-11-25,2026-12-01,4,open,-0.13,4.8,-4.93,-0.25
+BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,A,20,,2026-11-25,2026-12-01,4,open,3.71,4.8,-1.09,7.41
+A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,B,5,,2026-11-25,2026-12-01,4,open,-0.13,4.8,-4.93,-0.25
+BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,B,5,,2026-11-25,2026-12-01,4,open,3.71,4.8,-1.09,7.41
+A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,C,60,,2026-11-25,2026-12-01,4,open,-0.13,4.8,-4.93,-0.25
+BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,C,60,,2026-11-25,2026-12-01,4,open,3.71,4.8,-1.09,7.41
+BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,F,20,,2026-11-25,2026-12-01,4,open,3.71,4.8,-1.09,7.41
+A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,G,20,,2026-11-25,2026-12-01,4,open,-0.13,4.8,-4.93,-0.25
+ADI,2026-11-24,4.56,-0.1688698675911085,2026-11-24 17:45,True,H,20,,2026-11-25,2026-12-01,4,open,20.98,4.8,16.18,41.95
+A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,I,20,,2026-11-25,2026-12-01,4,open,-0.13,4.8,-4.93,-0.25
+BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,I,20,,2026-11-25,2026-12-01,4,open,3.71,4.8,-1.09,7.41
+A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,J,20,,2026-11-25,2026-12-01,4,open,-0.13,4.8,-4.93,-0.25
+BBY,2026-11-24,8.64,0.0318698107100289,2026-11-24 17:45,True,J,20,,2026-11-25,2026-12-01,4,open,3.71,4.8,-1.09,7.41
+A,2026-11-24,7.71,0.047349880248887,2026-11-24 17:45,True,K,20,,2026-11-25,2026-12-01,4,open,-0.13,4.8,-4.93,-0.25
+HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,A,20,,2026-11-27,2026-12-01,3,open,-1.94,1.52,-3.46,-3.89
+HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,B,5,,2026-11-27,2026-12-01,3,open,-1.94,1.52,-3.46,-3.89
+HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,C,60,,2026-11-27,2026-12-01,3,open,-1.94,1.52,-3.46,-3.89
+HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,D,20,,2026-11-27,2026-12-01,3,open,-1.94,1.52,-3.46,-3.89
+HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,F,20,,2026-11-27,2026-12-01,3,open,-1.94,1.52,-3.46,-3.89
+HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,J,20,,2026-11-27,2026-12-01,3,open,-1.94,1.52,-3.46,-3.89
+HPQ,2026-11-25,12.04,0.1177828289135904,2026-11-25 17:46,True,K,20,,2026-11-27,2026-12-01,3,open,-1.94,1.52,-3.46,-3.89
