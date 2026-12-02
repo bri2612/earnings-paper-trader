@@ -1,17 +1,17 @@
-# Paper-trading report — 2026-12-01
+# Paper-trading report — 2026-12-02
 
 Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% included.
 
 | | Strategy | Closed | Win | Avg | S&P 500 same dates | Beat S&P by | t | £200/trade P&L | £500 plan: extra vs S&P | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| A | Beat >5% and up >3% vs S&P on the day; hold 20 days | 13 | 77% | +0.90% | -3.53% | +4.43% | 2.8 | £+23 | £+5.76 | 41 | no-go |
-| B | Same as A; hold 5 days | 51 | 63% | +0.49% | -0.30% | +0.79% | 1.0 | £+50 | £+4.01 | 3 | no-go |
+| A | Beat >5% and up >3% vs S&P on the day; hold 20 days | 17 | 71% | +1.02% | -3.52% | +4.54% | 2.9 | £+35 | £+7.72 | 37 | no-go |
+| B | Same as A; hold 5 days | 53 | 64% | +0.59% | -0.11% | +0.69% | 0.9 | £+62 | £+3.67 | 1 | no-go |
 | C | Same as A; hold 60 days | 0 | | | | | | | | 54 | no-go |
-| D | Strong: beat >10% and up >5%; hold 20 days | 2 | 100% | +3.38% | -3.79% | +7.17% | nan | £+13 | £+1.43 | 12 | no-go |
+| D | Strong: beat >10% and up >5%; hold 20 days | 3 | 100% | +2.62% | -3.68% | +6.30% | 6.0 | £+16 | £+1.89 | 11 | no-go |
 | E | A plus volume > 3x normal; hold 20 days | 2 | 100% | +5.63% | -2.96% | +8.59% | nan | £+23 | £+1.72 | 9 | no-go |
-| F | A plus closed above its open (no fade); hold 20 days | 11 | 73% | +0.64% | -3.64% | +4.28% | 2.3 | £+14 | £+4.70 | 26 | no-go |
+| F | A plus closed above its open (no fade); hold 20 days | 15 | 67% | +0.85% | -3.59% | +4.44% | 2.5 | £+25 | £+6.66 | 22 | no-go |
 | G | A plus within 5% of 1-year high; hold 20 days | 6 | 83% | +1.47% | -3.51% | +4.98% | 2.5 | £+18 | £+2.99 | 16 | no-go |
-| H | Bounce: beat estimates but fell >5% vs S&P; hold 20 days | 7 | 29% | -8.95% | -3.55% | -5.40% | -1.4 | £-125 | £-3.78 | 28 | no-go |
+| H | Bounce: beat estimates but fell >5% vs S&P; hold 20 days | 15 | 20% | -5.96% | -3.50% | -2.45% | -1.1 | £-179 | £-3.68 | 20 | no-go |
 | I | A plus repeat beater (beat in >=75% of last 8 reports and last one); hold 20 days | 0 | | | | | | | | 10 | no-go |
 | J | A plus momentum (beat the S&P over the past year); hold 20 days | 0 | | | | | | | | 6 | no-go |
 | K | A plus reported after the market close; hold 20 days | 0 | | | | | | | | 2 | no-go |
@@ -26,22 +26,36 @@ Go-live test per strategy: ≥100 closed forward trades, beats the S&P 500 by >0
 - none
 
 ## SELL on the next trading day, any time before the US close (9pm UK) — paper
-- CLX (strategy A, bought 2026-11-04, now +14.3%)
-- DD (strategy A, bought 2026-11-04, now +1.5%)
-- ECHO (strategy A, bought 2026-11-04, now -5.5%)
-- RVTY (strategy A, bought 2026-11-04, now -9.7%)
-- DD (strategy D, bought 2026-11-04, now +1.5%)
-- CLX (strategy F, bought 2026-11-04, now +14.3%)
-- DD (strategy F, bought 2026-11-04, now +1.5%)
-- ECHO (strategy F, bought 2026-11-04, now -5.5%)
-- RVTY (strategy F, bought 2026-11-04, now -9.7%)
-- ADM (strategy H, bought 2026-11-04, now -4.7%)
-- APTV (strategy H, bought 2026-11-04, now -8.5%)
-- BALL (strategy H, bought 2026-11-04, now +4.5%)
-- HSIC (strategy H, bought 2026-11-04, now -0.2%)
-- IT (strategy H, bought 2026-11-04, now -13.1%)
-- KDP (strategy H, bought 2026-11-04, now -4.2%)
-- LDOS (strategy H, bought 2026-11-04, now -2.1%)
-- ZBRA (strategy H, bought 2026-11-04, now -0.8%)
-- A (strategy B, bought 2026-11-25, now -0.1%)
-- BBY (strategy B, bought 2026-11-25, now +3.7%)
+- ANET (strategy A, bought 2026-11-05, now +18.5%)
+- CDW (strategy A, bought 2026-11-05, now +1.6%)
+- GWW (strategy A, bought 2026-11-05, now -2.6%)
+- JKHY (strategy A, bought 2026-11-05, now -0.1%)
+- MCD (strategy A, bought 2026-11-05, now -0.5%)
+- PODD (strategy A, bought 2026-11-05, now -19.8%)
+- PRU (strategy A, bought 2026-11-05, now -4.7%)
+- SWK (strategy A, bought 2026-11-05, now -4.8%)
+- XYZ (strategy A, bought 2026-11-05, now -9.9%)
+- SWK (strategy D, bought 2026-11-05, now -4.8%)
+- XYZ (strategy D, bought 2026-11-05, now -9.9%)
+- ANET (strategy E, bought 2026-11-05, now +18.5%)
+- SWK (strategy E, bought 2026-11-05, now -4.8%)
+- XYZ (strategy E, bought 2026-11-05, now -9.9%)
+- CDW (strategy F, bought 2026-11-05, now +1.6%)
+- GWW (strategy F, bought 2026-11-05, now -2.6%)
+- JKHY (strategy F, bought 2026-11-05, now -0.1%)
+- MCD (strategy F, bought 2026-11-05, now -0.5%)
+- PODD (strategy F, bought 2026-11-05, now -19.8%)
+- PRU (strategy F, bought 2026-11-05, now -4.7%)
+- SWK (strategy F, bought 2026-11-05, now -4.8%)
+- XYZ (strategy F, bought 2026-11-05, now -9.9%)
+- GWW (strategy G, bought 2026-11-05, now -2.6%)
+- PRU (strategy G, bought 2026-11-05, now -4.7%)
+- SWK (strategy G, bought 2026-11-05, now -4.8%)
+- APA (strategy H, bought 2026-11-05, now +5.7%)
+- CRL (strategy H, bought 2026-11-05, now +9.5%)
+- CVS (strategy H, bought 2026-11-05, now +2.8%)
+- DDOG (strategy H, bought 2026-11-05, now +2.4%)
+- FIS (strategy H, bought 2026-11-05, now -10.3%)
+- IFF (strategy H, bought 2026-11-05, now -4.8%)
+- SMCI (strategy H, bought 2026-11-05, now -10.0%)
+- HPQ (strategy B, bought 2026-11-27, now +2.0%)
