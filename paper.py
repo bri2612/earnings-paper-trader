@@ -52,6 +52,8 @@ STRATEGIES = {
           lambda d: A(d) & (d.amc == 1), 20, "2026-11-20"),
     "L": ("A plus unusually big reaction (day move > 2x the stock's usual earnings move); hold 20 days",
           lambda d: A(d) & (d.day0 > 2 * d.avg_absday0), 20, "2026-11-27"),
+    "M": ("Big jump: up >8% vs S&P on the reaction day, whatever the EPS surprise; hold 20 days",
+          lambda d: d.day0 > .08, 20, "2026-12-04"),
 }
 
 

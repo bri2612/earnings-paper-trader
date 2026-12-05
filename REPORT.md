@@ -1,4 +1,4 @@
-# Paper-trading report — 2026-12-04
+# Paper-trading report — 2026-12-05
 
 Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% included.
 
@@ -16,6 +16,7 @@ Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% 
 | J | A plus momentum (beat the S&P over the past year); hold 20 days | 0 | | | | | | | | 6 | no-go |
 | K | A plus reported after the market close; hold 20 days | 0 | | | | | | | | 2 | no-go |
 | L | A plus unusually big reaction (day move > 2x the stock's usual earnings move); hold 20 days | 0 | | | | | | | | 0 | no-go |
+| M | Big jump: up >8% vs S&P on the reaction day, whatever the EPS surprise; hold 20 days | 0 | | | | | | | | 0 | no-go |
 
 Go-live test per strategy: ≥100 closed forward trades, beats the S&P 500 by >0.5%/trade, t ≥ 2.5, worst drawdown better than −20%.
 £500 plan = keep £500 in an S&P 500 fund and move £10 into each signal; the column shows how much more (or less) that would have made than just holding the fund.
