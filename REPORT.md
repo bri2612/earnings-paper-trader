@@ -1,4 +1,4 @@
-# Paper-trading report — 2026-12-07
+# Paper-trading report — 2026-12-08
 
 Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% included.
 
@@ -24,14 +24,12 @@ Go-live test per strategy: ≥100 closed forward trades, beats the S&P 500 by >0
 **Verdict: NO-GO — keep paper trading**
 
 ## BUY at the next US open (2:30pm UK) — paper
-- none
+- AZO (strategies H): beat by 6.7%, -7.2% vs S&P on report day
 
 ## SELL on the next trading day, any time before the US close (9pm UK) — paper
-- CEG (strategy A, bought 2026-11-10, now -10.9%)
-- NRG (strategy A, bought 2026-11-10, now +3.7%)
-- CEG (strategy D, bought 2026-11-10, now -10.9%)
-- NRG (strategy D, bought 2026-11-10, now +3.7%)
-- CEG (strategy F, bought 2026-11-10, now -10.9%)
-- NRG (strategy F, bought 2026-11-10, now +3.7%)
-- CEG (strategy I, bought 2026-11-10, now -10.9%)
-- NTAP (strategy B, bought 2026-12-02, now +1.8%)
+- TTWO (strategy A, bought 2026-11-11, now +4.0%)
+- TTWO (strategy D, bought 2026-11-11, now +4.0%)
+- TTWO (strategy E, bought 2026-11-11, now +4.0%)
+- TTWO (strategy F, bought 2026-11-11, now +4.0%)
+- SKYD (strategy H, bought 2026-11-11, now -19.2%)
+- TTWO (strategy I, bought 2026-11-11, now +4.0%)
