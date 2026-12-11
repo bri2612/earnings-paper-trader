@@ -1,4 +1,4 @@
-# Paper-trading report — 2026-12-10
+# Paper-trading report — 2026-12-11
 
 Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% included.
 
@@ -27,4 +27,4 @@ Go-live test per strategy: ≥100 closed forward trades, beats the S&P 500 by >0
 - none
 
 ## SELL on the next trading day, any time before the US close (9pm UK) — paper
-- none
+- CSCO (strategy H, bought 2026-11-16, now +24.1%)
