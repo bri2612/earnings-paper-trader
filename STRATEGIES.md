@@ -22,6 +22,7 @@ Backtest at the time each was added (UK costs of 0.3% round trip; "beat S&P" = a
 | K | A + reported after the market close; hold 20 | 2026-11-21 (counts reports from 11-20, entry 11-23) | 1677 / +1.07% / 5.3 / 12 of 12 | 183 / +1.65% / 1.7 |
 | L | A + day-0 move > 2x the stock's usual earnings move; hold 20 | 2026-11-28 (counts reports from 11-27, entry 11-30) | 1055 / +1.01% / 4.4 / 12 of 12 | 134 / +0.32% / 0.4 |
 | M | Big jump: day-0 > +8% vs S&P, any EPS surprise; hold 20 | 2026-12-05 (counts reports from 12-04, entry 12-07) | 1316 / +1.30% / 5.1 / 10 of 12 | 259 / +1.24% / 1.8 |
+| N | Repeat jump: day-0 > +3% vs S&P this report and last; hold 20 | 2026-12-12 (counts reports from 12-11, entry 12-14) | 1545 / +0.95% / 4.6 / 10 of 12 | 233 / +0.77% / 1.1 |
 
 Tested and rejected: predicting the earnings-day direction before the report (walk-forward accuracy 50.3%,
 all pre-report signals |correlation| ≤ 0.03).
@@ -69,4 +70,10 @@ Note: I–L are all subsets of A, so they will mostly rise and fall together; fu
 | Big jump: day-0 > +8% vs S&P, any EPS surprise | 1316 / +1.30% / 5.1 / 10 of 12 | 259 / +1.24% / 1.8 | **Added as M**: not an A-variant (doesn't need an EPS beat), per last week's note |
 | Beaten-down beater: A + more than 25% below the 1-year high (dist_hi < −0.25) | 549 / +2.06% / 4.3 / 9 of 12 | 100 / +2.94% / 2.7 | Passed but **not added** (one per week; another A-variant, only just meets 9 of 12 years). Eligible later without re-tuning. |
 
-Running total of ideas tried after A–H: 13 (5 added). With this many ideas tried, some passes will be luck; the live go-live test (t ≥ 2.5 on ≥ 100 forward trades) is what guards against that.
+
+### 2026-12-12 (weekly research #6), 1 idea tested, 1 added
+| Idea | Old: trades / beat S&P / t / years + | Locked: trades / beat S&P / t | Decision |
+|---|---|---|---|
+| Repeat jump: day-0 > +3% vs S&P on this report and the previous one (last_day0 > 0.03), any EPS surprise | 1545 / +0.95% / 4.6 / 10 of 12 | 233 / +0.77% / 1.1 | **Added as N** (not an A-variant; preferred over the held-back beaten-down beater) |
+
+Only one idea was tested this week to limit how many chances luck gets. Running total of ideas tried after A–H: 14 (6 added); 14 strategies live, cap 16. With this many ideas tried, some passes will be luck; the live go-live test (t ≥ 2.5 on ≥ 100 forward trades) is what guards against that.
