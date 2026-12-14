@@ -1,4 +1,4 @@
-# Paper-trading report — 2026-12-12
+# Paper-trading report — 2026-12-14
 
 Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% included.
 
@@ -11,7 +11,7 @@ Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% 
 | E | A plus volume > 3x normal; hold 20 days | 10 | 70% | +3.55% | -2.84% | +6.40% | 2.3 | £+71 | £+6.40 | 1 | no-go |
 | F | A plus closed above its open (no fade); hold 20 days | 33 | 55% | -0.19% | -3.23% | +3.05% | 2.4 | £-13 | £+10.05 | 5 | no-go |
 | G | A plus within 5% of 1-year high; hold 20 days | 21 | 71% | +1.47% | -2.32% | +3.80% | 3.6 | £+62 | £+7.97 | 1 | no-go |
-| H | Bounce: beat estimates but fell >5% vs S&P; hold 20 days | 32 | 34% | -3.92% | -3.08% | -0.84% | -0.4 | £-251 | £-2.68 | 4 | no-go |
+| H | Bounce: beat estimates but fell >5% vs S&P; hold 20 days | 33 | 36% | -3.02% | -3.21% | +0.19% | 0.1 | £-200 | £+0.61 | 3 | no-go |
 | I | A plus repeat beater (beat in >=75% of last 8 reports and last one); hold 20 days | 5 | 40% | +6.96% | -3.39% | +10.35% | 1.4 | £+70 | £+5.17 | 6 | no-go |
 | J | A plus momentum (beat the S&P over the past year); hold 20 days | 0 | | | | | | | | 6 | no-go |
 | K | A plus reported after the market close; hold 20 days | 0 | | | | | | | | 3 | no-go |
@@ -28,4 +28,4 @@ Go-live test per strategy: ≥100 closed forward trades, beats the S&P 500 by >0
 - none
 
 ## SELL on the next trading day, any time before the US close (9pm UK) — paper
-- CSCO (strategy H, bought 2026-11-16, now +24.1%)
+- none
