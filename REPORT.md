@@ -1,4 +1,4 @@
-# Paper-trading report — 2026-12-14
+# Paper-trading report — 2026-12-15
 
 Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% included.
 
@@ -25,7 +25,8 @@ Go-live test per strategy: ≥100 closed forward trades, beats the S&P 500 by >0
 **Verdict: NO-GO — keep paper trading**
 
 ## BUY at the next US open (2:30pm UK) — paper
-- none
+- ORCL (strategies A,B,C,F,K,M): beat by 8.0%, +11.1% vs S&P on report day
 
 ## SELL on the next trading day, any time before the US close (9pm UK) — paper
-- none
+- SNPS (strategy B, bought 2026-12-10, now -1.8%)
+- LULU (strategy B, bought 2026-12-10, now -7.5%)
