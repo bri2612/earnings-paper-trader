@@ -77,3 +77,7 @@ Note: I–L are all subsets of A, so they will mostly rise and fall together; fu
 | Repeat jump: day-0 > +3% vs S&P on this report and the previous one (last_day0 > 0.03), any EPS surprise | 1545 / +0.95% / 4.6 / 10 of 12 | 233 / +0.77% / 1.1 | **Added as N** (not an A-variant; preferred over the held-back beaten-down beater) |
 
 Only one idea was tested this week to limit how many chances luck gets. Running total of ideas tried after A–H: 14 (6 added); 14 strategies live, cap 16. With this many ideas tried, some passes will be luck; the live go-live test (t ≥ 2.5 on ≥ 100 forward trades) is what guards against that.
+
+### 2026-12-19 (weekly research #7), no ideas tested
+Deliberately skipped: 14 strategies are live (cap 16) and 14 ideas have been tried beyond A–H, so each extra test adds more chance of a lucky pass. Few new signals will arrive before the January earnings season, so the live strategies cannot be told apart yet anyway. The beaten-down beater (passed 2026-12-05) stays eligible.
+Live check: strategy A has 51 closed forward trades over 9 distinct entry days (all Nov 2026), +4.12% vs S&P per trade.
