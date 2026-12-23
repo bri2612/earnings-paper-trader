@@ -56,6 +56,10 @@ STRATEGIES = {
           lambda d: d.day0 > .08, 20, "2026-12-04"),
     "N": ("Repeat jump: up >3% vs S&P on this and the previous report's reaction day; hold 20 days",
           lambda d: (d.day0 > .03) & (d.last_day0 > .03), 20, "2026-12-11"),
+    "O": ("Beaten-down beater: beat >5%, up >2% vs S&P, and >25% below its 1-year high; hold 20 days",
+          lambda d: (d.surp > 5) & (d.day0 > .02) & (d.dist_hi < -.25), 20, "2026-12-23"),
+    "P": ("Big jump that held: up >12% vs S&P on the day and closed above its open; hold 20 days",
+          lambda d: (d.day0 > .12) & (d.intraday0 > 0), 20, "2026-12-23"),
 }
 
 

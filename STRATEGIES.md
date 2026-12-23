@@ -23,6 +23,8 @@ Backtest at the time each was added (UK costs of 0.3% round trip; "beat S&P" = a
 | L | A + day-0 move > 2x the stock's usual earnings move; hold 20 | 2026-11-28 (counts reports from 11-27, entry 11-30) | 1055 / +1.01% / 4.4 / 12 of 12 | 134 / +0.32% / 0.4 |
 | M | Big jump: day-0 > +8% vs S&P, any EPS surprise; hold 20 | 2026-12-05 (counts reports from 12-04, entry 12-07) | 1316 / +1.30% / 5.1 / 10 of 12 | 259 / +1.24% / 1.8 |
 | N | Repeat jump: day-0 > +3% vs S&P this report and last; hold 20 | 2026-12-12 (counts reports from 12-11, entry 12-14) | 1545 / +0.95% / 4.6 / 10 of 12 | 233 / +0.77% / 1.1 |
+| O | Beaten-down beater: beat >5%, day-0 > +2%, >25% below 1y high; hold 20 | 2026-12-23 | 644 / +2.27% / 5.3 / 9 of 12 | 118 / +3.83% / 3.6 |
+| P | Big jump that held: day-0 > +12% and closed above open; hold 20 | 2026-12-23 | 438 / +2.17% / 4.1 / 11 of 12 | 111 / +3.51% / 3.1 |
 
 Tested and rejected: predicting the earnings-day direction before the report (walk-forward accuracy 50.3%,
 all pre-report signals |correlation| ≤ 0.03).
@@ -81,3 +83,19 @@ Only one idea was tested this week to limit how many chances luck gets. Running 
 ### 2026-12-19 (weekly research #7), no ideas tested
 Deliberately skipped: 14 strategies are live (cap 16) and 14 ideas have been tried beyond A–H, so each extra test adds more chance of a lucky pass. Few new signals will arrive before the January earnings season, so the live strategies cannot be told apart yet anyway. The beaten-down beater (passed 2026-12-05) stays eligible.
 Live check: strategy A has 51 closed forward trades over 9 distinct entry days (all Nov 2026), +4.12% vs S&P per trade.
+
+### 2026-12-23 large grid search (user asked for a stronger, faster strategy)
+582 combinations tested on the old period only (EPS-surprise level x day-0 move x one extra filter x hold 5/10/20 days).
+Luck-adjusted bar for 582 tests: t >= 3.76 and positive in >= 9 of 12 years; 82 passed. Short holds (5-10 days) were weak (best about +0.5%/trade).
+The 6 passers with the highest profit per trade were then checked ONCE on the locked year:
+
+| Candidate | Old: trades / beat S&P / t / years + | Locked: trades / beat S&P / t | Decision |
+|---|---|---|---|
+| beat >20%, up >2%, >25% below 1y high, 20d | 291 / +2.91% / 4.1 / 10 of 12 | 38 / +0.37% / 0.2 | Not added: weak in locked year |
+| beat >5%, up >12%, after close, 20d | 267 / +2.76% / 4.2 / 10 of 12 | 59 / +2.57% / 1.5 | Not added: few locked trades |
+| beat >0%, up >12%, after close, 20d | 299 / +2.73% / 4.5 / 10 of 12 | 69 / +3.29% / 2.0 | Not added: overlaps P, fewer trades |
+| beat >5%, up >2%, >25% below 1y high, 20d | 644 / +2.27% / 5.3 / 9 of 12 | 118 / +3.83% / 3.6 | **Added as O** |
+| any surprise, up >12%, closed above open, 20d | 438 / +2.17% / 4.1 / 11 of 12 | 111 / +3.51% / 3.1 | **Added as P** |
+| beat >10%, up >8%, after close, 20d | 468 / +2.14% / 4.8 / 9 of 12 | 59 / +3.33% / 1.8 | Not added: few locked trades |
+
+Caveats: the locked year has been consulted for ~20 earlier ideas, so it is no longer untouched. Survivorship bias (only current S&P 500 members) flatters "beaten-down" stocks in particular (O), since the ones that kept falling were often removed from the index. The cap of 16 strategies is now reached.
