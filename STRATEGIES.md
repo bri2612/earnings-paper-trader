@@ -99,3 +99,6 @@ The 6 passers with the highest profit per trade were then checked ONCE on the lo
 | beat >10%, up >8%, after close, 20d | 468 / +2.14% / 4.8 / 9 of 12 | 59 / +3.33% / 1.8 | Not added: few locked trades |
 
 Caveats: the locked year has been consulted for ~20 earlier ideas, so it is no longer untouched. Survivorship bias (only current S&P 500 members) flatters "beaten-down" stocks in particular (O), since the ones that kept falling were often removed from the index. The cap of 16 strategies is now reached.
+
+### 2026-12-26 (weekly research #8), no ideas tested
+The 16-strategy cap was reached on 2026-12-23 (O and P added after the 582-combination grid search), so no new strategy can be added and no new ideas were tested. Next useful step: compare live results across strategies once January–February earnings-season trades close.
