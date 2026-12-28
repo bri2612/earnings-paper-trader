@@ -1,11 +1,11 @@
-# Paper-trading report — 2026-12-24
+# Paper-trading report — 2026-12-28
 
 Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% included.
 
 | | Strategy | Closed | Win | Avg | S&P 500 same dates | Beat S&P by | t | £200/trade P&L | £500 plan: extra vs S&P | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | A | Beat >5% and up >3% vs S&P on the day; hold 20 days | 54 | 61% | +1.36% | -2.36% | +3.72% | 2.8 | £+147 | £+20.10 | 4 | no-go |
-| B | Same as A; hold 5 days | 57 | 65% | +0.70% | +0.04% | +0.66% | 0.9 | £+80 | £+3.75 | 1 | no-go |
+| B | Same as A; hold 5 days | 58 | 64% | +0.61% | +0.05% | +0.56% | 0.8 | £+71 | £+3.23 | 0 | no-go |
 | C | Same as A; hold 60 days | 0 | | | | | | | | 58 | no-go |
 | D | Strong: beat >10% and up >5%; hold 20 days | 14 | 64% | +1.78% | -2.15% | +3.93% | 1.8 | £+50 | £+5.51 | 1 | no-go |
 | E | A plus volume > 3x normal; hold 20 days | 11 | 64% | +3.00% | -2.83% | +5.83% | 2.2 | £+66 | £+6.42 | 2 | no-go |
@@ -30,4 +30,4 @@ Go-live test per strategy: ≥100 closed forward trades, beats the S&P 500 by >0
 - none
 
 ## SELL on the next trading day, any time before the US close (9pm UK) — paper
-- CCL (strategy B, bought 2026-12-21, now -2.6%)
+- none
