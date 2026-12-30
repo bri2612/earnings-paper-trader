@@ -1,4 +1,4 @@
-# Paper-trading report — 2026-12-29
+# Paper-trading report — 2026-12-30
 
 Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% included.
 
@@ -30,8 +30,4 @@ Go-live test per strategy: ≥100 closed forward trades, beats the S&P 500 by >0
 - none
 
 ## SELL on the next trading day, any time before the US close (9pm UK) — paper
-- NTAP (strategy A, bought 2026-12-02, now +19.0%)
-- NTAP (strategy F, bought 2026-12-02, now +19.0%)
-- NTAP (strategy I, bought 2026-12-02, now +19.0%)
-- NTAP (strategy J, bought 2026-12-02, now +19.0%)
-- NTAP (strategy K, bought 2026-12-02, now +19.0%)
+- none
