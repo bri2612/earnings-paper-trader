@@ -1,4 +1,4 @@
-# Paper-trading report — 2026-12-30
+# Paper-trading report — 2026-12-31
 
 Paper only. Genuine forward trades only (logged before entry). UK costs of 0.3% included.
 
