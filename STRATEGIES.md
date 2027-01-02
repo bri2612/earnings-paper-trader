@@ -102,3 +102,6 @@ Caveats: the locked year has been consulted for ~20 earlier ideas, so it is no l
 
 ### 2026-12-26 (weekly research #8), no ideas tested
 The 16-strategy cap was reached on 2026-12-23 (O and P added after the 582-combination grid search), so no new strategy can be added and no new ideas were tested. Next useful step: compare live results across strategies once January–February earnings-season trades close.
+
+### 2027-01-02 (weekly research #9), no ideas tested
+16-strategy cap reached; holiday weeks brought no new closed trades, so there was nothing new to learn. Live totals unchanged: strategy A 54 closed forward trades, +3.72% vs S&P per trade. Next meaningful check: January–February earnings season.
